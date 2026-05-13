@@ -1,0 +1,62 @@
+{
+  "model": "tripletnet",
+  "embedding_dim": 32,
+  "class_structure": {
+    "knn_accuracy": 0.9833,
+    "silhouette": 0.43094003200531006,
+    "intra_inter_ratio": 0.35411694645881653
+  },
+  "geometry": {
+    "participation_ratio": 0.21017995282753432,
+    "intrinsic_dim": 8,
+    "distance_concentration": 0.25231096148490906,
+    "hubness": 1.1106972808032478
+  },
+  "roundtrip": {},
+  "expert": {
+    "triplet_accuracy": 0.825,
+    "triplet_accuracy_intra": 0.66,
+    "triplet_accuracy_inter": 0.99,
+    "n_triplets": 400,
+    "n_triplets_intra": 200,
+    "n_triplets_inter": 200
+  },
+  "expert_confidence": {
+    "coverages": [
+      1.0,
+      0.9,
+      0.8,
+      0.7,
+      0.6,
+      0.5,
+      0.4,
+      0.3,
+      0.2,
+      0.1
+    ],
+    "accuracies": [
+      0.66,
+      0.6666666666666666,
+      0.675,
+      0.7071428571428572,
+      0.7166666666666667,
+      0.73,
+      0.7375,
+      0.7666666666666667,
+      0.8,
+      0.85
+    ],
+    "margins": [
+      0.0010599193784981387,
+      0.017248560531145127,
+      0.03666764529646623,
+      0.05517844885715927,
+      0.06853762702279027,
+      0.08974567990341244,
+      0.11322123827477147,
+      0.1508214266172118,
+      0.18671856278672114,
+      0.28062616088275716
+    ]
+  }
+}

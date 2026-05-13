@@ -1,0 +1,70 @@
+{
+  "model": "prototype_vae",
+  "embedding_dim": 32,
+  "class_structure": {
+    "knn_accuracy": 0.9326,
+    "silhouette": 0.2126685082912445,
+    "intra_inter_ratio": 0.542924165725708
+  },
+  "geometry": {
+    "participation_ratio": 0.19151234483756574,
+    "intrinsic_dim": 6,
+    "distance_concentration": 0.26875054836273193,
+    "hubness": 0.42646112123218183
+  },
+  "roundtrip": {
+    "mean_pairwise_distance": 1.9620110988616943,
+    "rte_real": 0.37396639585494995,
+    "rte_interpolated": 0.3704458773136139,
+    "rte_sampled": 0.521662712097168,
+    "rte_real_rel": 0.19060360875222118,
+    "rte_interpolated_rel": 0.1888092669447877,
+    "rte_sampled_rel": 0.26588163155642824
+  },
+  "expert": {
+    "triplet_accuracy": 0.85,
+    "triplet_accuracy_intra": 0.765,
+    "triplet_accuracy_inter": 0.935,
+    "n_triplets": 400,
+    "n_triplets_intra": 200,
+    "n_triplets_inter": 200
+  },
+  "expert_confidence": {
+    "coverages": [
+      1.0,
+      0.9,
+      0.8,
+      0.7,
+      0.6,
+      0.5,
+      0.4,
+      0.3,
+      0.2,
+      0.1
+    ],
+    "accuracies": [
+      0.765,
+      0.7833333333333333,
+      0.78125,
+      0.8142857142857143,
+      0.8416666666666667,
+      0.82,
+      0.85,
+      0.9,
+      0.925,
+      1.0
+    ],
+    "margins": [
+      0.00012107803542865664,
+      0.02509549119976935,
+      0.04196177544939681,
+      0.06506955243998513,
+      0.09010088339117994,
+      0.12411397214814457,
+      0.17094637746165048,
+      0.21391190306366833,
+      0.2545506377275773,
+      0.31611905025076575
+    ]
+  }
+}

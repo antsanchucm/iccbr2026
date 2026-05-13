@@ -1,0 +1,18 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# macOS
+.DS_Store
+
+# Generated outputs (regenerable via `python -m iccbr26.compare`)
+images/
+results/comparison_table.md
+results/confidence_accuracy_table.md

@@ -1,0 +1,22 @@
+[project]
+name = "iccbr26"
+version = "0.1.0"
+description = "Embedding space analysis for Case-Based Reasoning with MNIST"
+readme = "README.md"
+authors = [
+    { name = "Antonio Sánchez", email = "antsanch@ucm.es" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "keras>=3.13.2",
+    "matplotlib>=3.10.8",
+    "numpy>=2.4.3",
+    "pillow>=12.1.1",
+    "scikit-learn>=1.8.0",
+    "streamlit>=1.55.0",
+    "tensorflow>=2.21.0",
+]
+
+[build-system]
+requires = ["uv_build>=0.10.6,<0.11.0"]
+build-backend = "uv_build"

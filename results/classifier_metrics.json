@@ -1,0 +1,62 @@
+{
+  "model": "classifier",
+  "embedding_dim": 32,
+  "class_structure": {
+    "knn_accuracy": 0.987,
+    "silhouette": 0.4137595593929291,
+    "intra_inter_ratio": 0.3553895652294159
+  },
+  "geometry": {
+    "participation_ratio": 0.17386151166792657,
+    "intrinsic_dim": 6,
+    "distance_concentration": 0.2841103971004486,
+    "hubness": 0.7949742780878578
+  },
+  "roundtrip": {},
+  "expert": {
+    "triplet_accuracy": 0.8225,
+    "triplet_accuracy_intra": 0.655,
+    "triplet_accuracy_inter": 0.99,
+    "n_triplets": 400,
+    "n_triplets_intra": 200,
+    "n_triplets_inter": 200
+  },
+  "expert_confidence": {
+    "coverages": [
+      1.0,
+      0.9,
+      0.8,
+      0.7,
+      0.6,
+      0.5,
+      0.4,
+      0.3,
+      0.2,
+      0.1
+    ],
+    "accuracies": [
+      0.655,
+      0.6722222222222223,
+      0.7,
+      0.7285714285714285,
+      0.725,
+      0.75,
+      0.825,
+      0.8333333333333334,
+      0.85,
+      0.85
+    ],
+    "margins": [
+      0.000653757143546909,
+      0.024942969366073837,
+      0.0447929249798692,
+      0.06723615728229285,
+      0.08697723060388862,
+      0.1267091697214077,
+      0.15815075667394685,
+      0.20956174663671673,
+      0.2532098334120423,
+      0.30628143286341153
+    ]
+  }
+}
